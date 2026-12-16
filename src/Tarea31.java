@@ -26,14 +26,14 @@ public class Tarea31 {
                     .connectTimeout(Duration.ofSeconds(4))
                     .build();
 
-            HttpRequest peticion = HttpRequest.newBuilder() // 2. la petición
+            HttpRequest peticion = HttpRequest.newBuilder()
                     .uri(URI.create(entrada))
                     .timeout(Duration.ofSeconds(4))
                     .GET()
                     .build();
 
             HttpResponse<String> respuesta = cliente.send(peticion,
-                    HttpResponse.BodyHandlers.ofString()); // 3. enviar: BLOQUEA
+                    HttpResponse.BodyHandlers.ofString());
             int codigo = respuesta.statusCode();
             switch (codigo / 100) {
                 case 2:
