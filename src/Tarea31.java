@@ -11,7 +11,7 @@ import java.time.Duration;
 import java.util.Scanner;
 
 
-public class PrimeraPeticion {
+public class Tarea31 {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
